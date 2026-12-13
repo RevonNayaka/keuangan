@@ -8,7 +8,9 @@
 <meta name="theme-color" content="#ec4899">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135679.png">
+<!-- INI XML / SVG LOGO YANG UDAH DISATUIN JADI FAVICON, GAK PERLU FILE icon.svg LAGI -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23ec4899'/%3E%3Cstop offset='0.5' stop-color='%23a855f7'/%3E%3Cstop offset='1' stop-color='%233b82f6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='110' fill='url(%23g)'/%3E%3Crect x='78' y='158' width='356' height='196' rx='42' fill='white'/%3E%3Crect x='108' y='228' width='110' height='36' rx='14' fill='%23ec4899'/%3E%3Ccircle cx='348' cy='256' r='68' fill='%23fbbf24' stroke='%233b82f6' stroke-width='6'/%3E%3Ccircle cx='348' cy='256' r='18' fill='%233b82f6'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="./icon-192.png">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <style>
@@ -97,6 +99,7 @@ small{color:var(--muted)}
 <canvas id="galaxy"></canvas><canvas id="snow"></canvas><div id="nebula"></div>
 <div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div>
 
+<!-- LOGO XML / SVG UDAH DISATUIN DI SINI, SAMA PERSIS KAYAK FAVICON DI ATAS -->
 <div id="lockScreen"><div class="lock-box"><div class="lock-logo"><svg viewBox="0 0 100 100" fill="none"><rect x="8" y="24" width="84" height="56" rx="16" fill="white"/><circle cx="70" cy="52" r="13" fill="#fbbf24" stroke="#3b82f6" stroke-width="2"/><circle cx="70" cy="52" r="4" fill="#3b82f6"/><rect x="18" y="34" width="26" height="7" rx="3.5" fill="#ec4899"/></svg></div><h2 id="lockTitle" style="margin:8px 0 4px">Daftar DompetKu</h2><p id="lockDesc" style="margin:0">Keuangan kamu, lebih rapi dan aman</p><p id="lockSub" style="font-size:13px">Isi nama kamu dulu, terus buat PIN</p><div id="namaWrap"><div class="lock-label">1. Nama Kamu</div><input type="text" id="namaInput" placeholder="Contoh: Von" maxlength="20"></div><div class="lock-label">2. Buat PIN 6 Digit</div><input type="password" id="pinInput" maxlength="6" placeholder="••••••" inputmode="numeric"><button class="btn btn-masuk" id="btnLock" onclick="unlock()">Daftar dan Buat PIN</button><button class="btn btn-grey" onclick="resetPIN()">Lupa PIN? Reset PIN Aja</button><small style="display:block;margin-top:10px;font-size:11px">Reset PIN tidak menghapus data uang kamu.</small><p id="pinError" style="color:#ef4444"></p><div style="font-size:11px;color:var(--muted)">Made by <b>@revv</b> - Pink dan Blue Edition - Offline</div></div></div>
 
 <div class="topbar" id="topbar"><div class="topbar-inner"><div class="logo"><div class="logo-icon"><svg viewBox="0 0 100 100" fill="none"><rect x="8" y="24" width="84" height="56" rx="16" fill="white"/><circle cx="70" cy="52" r="13" fill="#fbbf24" stroke="#3b82f6" stroke-width="2"/><circle cx="70" cy="52" r="4" fill="#3b82f6"/><rect x="18" y="34" width="26" height="7" rx="3.5" fill="#ec4899"/></svg></div><div><b>DompetKu</b><small>@revv - PINK dan BLUE - OFFLINE</small></div></div><div class="nav-actions"><button class="galaxy-btn" onclick="toggleHemat()" id="hematBtn">Hemat: OFF</button><button class="galaxy-btn" onclick="toggleGalaxy()" id="galaxyBtn">Efek: ON</button><button class="icon-btn" onclick="toggleTheme()" id="themeBtn">Mode Terang</button><button class="icon-btn" onclick="lockApp()">Kunci</button></div></div></div>
