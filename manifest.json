@@ -1,11 +1,15 @@
 {
-  "name": "DompetKu",
+  "name": "DompetKu - by @revv",
   "short_name": "DompetKu",
+  "description": "DompetKu by @revv - Pink & Blue Edition - Offline & Ringan",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#050510",
-  "theme_color": "#7c3aed",
+  "orientation": "portrait",
+  "background_color": "#fdf2f8",
+  "theme_color": "#ec4899",
   "icons": [
-    { "src": "https://cdn-icons-png.flaticon.com/512/3135/3135679.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "https://cdn-icons-png.flaticon.com/512/3135/3135679.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "https://cdn-icons-png.flaticon.com/512/3135/3135679.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }
